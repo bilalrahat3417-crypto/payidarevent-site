@@ -170,7 +170,7 @@ document.addEventListener('pointerleave',()=>{if(!mob.matches)set('')});
 document.querySelectorAll('[data-side]').forEach(l=>l.addEventListener('pointerenter',()=>set(l.dataset.side)));
 /* bağlantılar */
 const CANLI=/payidarevent\.com\.tr$/.test(location.hostname);
-const U={ev:CANLI?'/events/':'https://claude.ai/artifact/RGZCpKYponrrPwYCAS95S2',lm:CANLI?'/limonluk/':'https://claude.ai/artifact/9rqJafadB6vpc1bjLzPjEB',menu:CANLI?'/limonluk/menu/':'https://claude.ai/artifact/9rqJafadB6vpc1bjLzPjEB#lezzetler'};
+const U={ev:CANLI?'/events/':'https://claude.ai/artifact/RGZCpKYponrrPwYCAS95S2',lm:CANLI?'/limonluk/':'https://claude.ai/artifact/14XgkASRaBUcctNUbT251w',menu:CANLI?'/limonluk/menu/':'https://claude.ai/artifact/14XgkASRaBUcctNUbT251w#lezzetler'};
 document.querySelectorAll('[data-go]').forEach(a=>a.href=U[a.dataset.go]);
 const git=u=>{try{window.top.location.href=u}catch(e){window.open(u,'_blank','noopener')}};
 let gid=false;
