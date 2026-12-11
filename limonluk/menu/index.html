@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payidar Limonluk · Menü</title>
+<meta name="description" content="Payidar Limonluk menüsü: cheesecake'ler, pastalar, sufleler, makaron, donut, berliner ve taze sıkma içecekler.">
+<meta name="theme-color" content="#123A8C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* VOICE: sıcak, kurumsal kafe menüsü · IDEA: Akdeniz limonluğunda basılı menü kartı · PICTURE: her ürün kendi kendine dönen stüdyo çekimi
+     COLOUR: kireç beyazı zemin, kobalt başlıklar, limon sarısı vurgu, yaprak yeşili kategori · TYPE: Fraunces başlık + Inter metin · LAYOUT: yapışkan kategori şeridi, mobilde tek, genişte iki/üç sütun kart */
+  :root{--kobalt:#123A8C;--limon:#F2C81B;--yaprak:#3E7A3A;--kirec:#FBF8F1;--metin:#1B2233;--soluk:#5B6375;--cizgi:#ECE6D6}
+  *{box-sizing:border-box;min-width:0;margin:0;padding:0}
+  body{font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--kirec);color:var(--metin);-webkit-font-smoothing:antialiased;overflow-x:clip}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+  .top{background:var(--kobalt);color:#fff;padding:22px max(5vw,18px) 18px;position:relative;overflow:hidden}
+  .top::after{content:"";position:absolute;right:-40px;top:-50px;width:180px;height:180px;border-radius:50%;background:var(--limon);opacity:.95}
+  .top::before{content:"";position:absolute;right:58px;top:70px;width:46px;height:26px;border-radius:0 26px 0 26px;background:var(--yaprak);transform:rotate(-20deg);z-index:1}
+  .brand{position:relative;z-index:2;max-width:1240px;margin:0 auto}
+  @media(max-width:560px){.top::after{width:120px;height:120px;right:-52px;top:-58px}.top::before{right:16px;top:34px;width:32px;height:18px}.brand{padding-right:56px}}
+  .brand small{display:block;font-size:13px;opacity:.8}
+  .brand h1{font:700 clamp(30px,6vw,44px)/1.05 Fraunces,Georgia,serif;margin-top:2px}
+  .brand p{margin-top:8px;font-size:14px;opacity:.85;max-width:34ch}
+</style>
+<header class="top"><div class="brand"><small>Menü</small><h1>Payidar Limonluk</h1><p>Tatlılar ve taze sıkma içecekler. Ürünler kartında kendi etrafında döner.</p></div></header>
+
+<style>
+  .cats{position:sticky;top:0;z-index:5;background:rgba(251,248,241,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--cizgi)}
+  .cats .scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,18px);max-width:1240px;margin:0 auto;scrollbar-width:none}
+  .cats .scroll::-webkit-scrollbar{display:none}
+  .cats a{flex:none;text-decoration:none;color:var(--kobalt);font-weight:600;font-size:14px;padding:9px 14px;border-radius:999px;border:1px solid #D9DFEE;background:#fff;min-height:40px;display:flex;align-items:center}
+  .cats a.on{background:var(--kobalt);color:#fff;border-color:var(--kobalt)}
+  .cats a:focus-visible{outline:2px solid var(--limon);outline-offset:2px}
+</style>
+<nav class="cats" aria-label="Kategoriler"><div class="scroll" id="cats"></div></nav>
+
+<style>
+  main{max-width:1240px;margin:0 auto;padding:8px max(5vw,18px) 56px}
+  section{scroll-margin-top:70px;padding-top:26px}
+  h2{font:600 26px/1.1 Fraunces,Georgia,serif;color:var(--kobalt);display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--limon);box-shadow:0 0 0 3px #FDF3C4}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:14px}
+  @media(min-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(18,58,140,.06),0 10px 26px rgba(18,58,140,.07);display:flex;flex-direction:column}
+  .media{position:relative;aspect-ratio:1/1;background:#fff}
+  .media video,.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  h3{font:600 19px/1.2 Fraunces,Georgia,serif;color:var(--kobalt)}
+  .price{font-weight:600;white-space:nowrap;color:var(--metin)}
+  .price.empty{color:#BCC3D1}
+  .desc{font-size:14.5px;color:#3A4152}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:4px}
+  .chip{font-size:12.5px;padding:4px 10px;border-radius:999px;background:#FEF7DA;border:1px solid #F5E39C;color:#5A4A08;white-space:nowrap}
+  .alrj{font-size:12.5px;color:var(--soluk);border-top:1px dashed var(--cizgi);padding-top:8px}
+  footer{text-align:center;font-size:13px;color:var(--soluk);padding:0 18px 40px}
+</style>
+<main id="menu" aria-live="polite"><p style="padding:30px 0;color:var(--soluk)">Menü yükleniyor…</p></main>
+<footer>Payidar Limonluk · Fiyatlara KDV dahildir. Alerjen bilgisi için lütfen personelimize danışın.</footer>
+
+<script>
+{
+  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const slug=s=>s.toLowerCase().replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/ö/g,'o').replace(/ş/g,'s').replace(/ü/g,'u').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const fmtPrice=p=>p==null?'<span class="price empty">— ₺</span>':`<span class="price">${esc(Number(p).toLocaleString('tr-TR'))} ₺</span>`;
+  const card=u=>`<article class="card">
+      <div class="media"><video muted loop playsinline preload="none" poster="${esc(u.dosyalar.kapak)}" aria-label="${esc(u.ad)} dönen görsel">
+        <source src="${esc(u.dosyalar.dongu_webm)}" type="video/webm"><source src="${esc(u.dosyalar.dongu_mp4)}" type="video/mp4"></video></div>
+      <div class="body"><div class="row"><h3>${esc(u.ad)}</h3>${fmtPrice(u.fiyat)}</div>
+        <p class="desc">${esc(u.aciklama)}</p>
+        <div class="meta">${u.gramaj?`<span class="chip">${esc(u.gramaj)} g</span>`:''}</div>
+        <div class="alrj">Alerjen: ${u.alerjenler&&u.alerjenler.length?esc(u.alerjenler.join(', ')):'—'}</div></div></article>`;
+  fetch('urunler.json').then(r=>r.json()).then(d=>{
+    const cats=d.kategoriler;
+    document.getElementById('cats').innerHTML=cats.map((c,i)=>`<a href="#${slug(c)}" class="${i?'':'on'}">${esc(c)}</a>`).join('');
+    document.getElementById('menu').innerHTML=cats.map(c=>{
+      const items=d.urunler.filter(u=>u.kategori===c); if(!items.length) return '';
+      return `<section id="${slug(c)}"><h2>${esc(c)}</h2><div class="grid">${items.map(card).join('')}</div></section>`;}).join('');
+    // play only the cards on screen
+    const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;
+      if(e.isIntersecting&&!reduce){ if(v.preload!=='auto'){v.preload='auto';v.load();} const p=v.play(); if(p&&p.catch)p.catch(()=>{}); } else v.pause();}),{threshold:.35});
+    document.querySelectorAll('.media video').forEach(v=>vio.observe(v));
+    // highlight the active category
+    const links=[...document.querySelectorAll('.cats a')];
+    const sio=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+      const on=links.find(a=>a.classList.contains('on')); if(on) on.scrollIntoView({inline:'center',block:'nearest'}); }}),{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('main section').forEach(s=>sio.observe(s));
+  }).catch(()=>{document.getElementById('menu').innerHTML='<p style="padding:30px 0">Menü şu an yüklenemedi. Lütfen sayfayı yenileyin.</p>';});
+}
+</script>
+</body>
+</html>
