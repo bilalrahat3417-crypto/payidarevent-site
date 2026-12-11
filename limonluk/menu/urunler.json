@@ -404,6 +404,20 @@
     "dongu_webm": "360/espresso/dongu.webm",
     "dongu_mp4": "360/espresso/dongu.mp4"
    }
+  },
+  {
+   "id": "americano",
+   "ad": "Americano",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Espressonun sıcak suyla buluştuğu sade, yumuşak içimli siyah kahve.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/americano/kapak.webp",
+    "dongu_webm": "360/americano/dongu.webm",
+    "dongu_mp4": "360/americano/dongu.mp4"
+   }
   }
  ],
  "kategori_idleri": {
