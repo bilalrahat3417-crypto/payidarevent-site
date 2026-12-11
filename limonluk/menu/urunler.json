@@ -334,6 +334,76 @@
     "dongu_webm": "360/nar-suyu/dongu.webm",
     "dongu_mp4": "360/nar-suyu/dongu.mp4"
    }
+  },
+  {
+   "id": "turk-kahvesi",
+   "ad": "Türk Kahvesi",
+   "kategori": "Türk Kahveleri",
+   "aciklama": "Közde, bakır cezvede ağır ağır pişen; bol köpüklü geleneksel Türk kahvesi. Yanında bir bardak su ile servis edilir.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/turk-kahvesi/kapak.webp",
+    "dongu_webm": "360/turk-kahvesi/dongu.webm",
+    "dongu_mp4": "360/turk-kahvesi/dongu.mp4"
+   }
+  },
+  {
+   "id": "sutlu-turk-kahvesi",
+   "ad": "Sütlü Türk Kahvesi",
+   "kategori": "Türk Kahveleri",
+   "aciklama": "Suyu yerine sütle pişirilen, daha yumuşak içimli ve kremamsı köpüklü Türk kahvesi.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/sutlu-turk-kahvesi/kapak.webp",
+    "dongu_webm": "360/sutlu-turk-kahvesi/dongu.webm",
+    "dongu_mp4": "360/sutlu-turk-kahvesi/dongu.mp4"
+   }
+  },
+  {
+   "id": "dibek-kahvesi",
+   "ad": "Dibek Kahvesi",
+   "kategori": "Türk Kahveleri",
+   "aciklama": "Taş dibekte dövülerek öğütülen çekirdeklerden; daha yoğun aromalı, kadifemsi köpüklü geleneksel kahve.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/dibek-kahvesi/kapak.webp",
+    "dongu_webm": "360/dibek-kahvesi/dongu.webm",
+    "dongu_mp4": "360/dibek-kahvesi/dongu.mp4"
+   }
+  },
+  {
+   "id": "menengic-kahvesi",
+   "ad": "Menengiç Kahvesi",
+   "kategori": "Türk Kahveleri",
+   "aciklama": "Güneydoğu'nun yabani fıstığı menengiçten, sütle pişirilen; kafeinsiz, hafif fıstıksı ve kremamsı bir yöresel lezzet.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/menengic-kahvesi/kapak.webp",
+    "dongu_webm": "360/menengic-kahvesi/dongu.webm",
+    "dongu_mp4": "360/menengic-kahvesi/dongu.mp4"
+   }
+  },
+  {
+   "id": "espresso",
+   "ad": "Espresso",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Taze çekilmiş çekirdeklerden tek shot; yoğun gövdeli, fındık rengi kremalı espresso.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/espresso/kapak.webp",
+    "dongu_webm": "360/espresso/dongu.webm",
+    "dongu_mp4": "360/espresso/dongu.mp4"
+   }
   }
  ],
  "kategori_idleri": {
