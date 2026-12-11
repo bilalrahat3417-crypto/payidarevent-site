@@ -1,0 +1,5 @@
+.cookie{position:fixed;inset:auto 16px 16px auto;z-index:70;max-width:380px;background:#111;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.6);font:400 13.5px/1.5 Poppins,sans-serif;color:#ddd;display:none}
+.cookie.show{display:block}.cookie a{color:var(--acc)}.cookie .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.cookie .btn{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--acc);color:#0b0b0b;font:700 13px Poppins;cursor:pointer}
+.cookie .btn.ghost{background:#2b2b2b;color:#fff;font-weight:500}
+.dock[hidden]{display:none!important}

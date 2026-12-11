@@ -2,51 +2,191 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Payidar — Events & Limonluk · Şanlıurfa</title>
-<meta name="description" content="Payidar Events organizasyon ve Payidar Limonluk kafe. Şanlıurfa. Çok yakında.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Payidar · Şanlıurfa — Payidar Events ve Payidar Limonluk</title>
+<meta name="description" content="Payidar: Şanlıurfa'da organizasyon firması Payidar Events ve kendine özgü mekânı Payidar Limonluk. Bir kapı seçin.">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fraunces:ital,wght@1,500;1,600&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#14130f; --cream:#f6f1e6; --lemon:#e9c93b; --leaf:#2f5d43; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html,body { height:100%; }
-  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background:var(--ink); color:var(--cream);
-         display:grid; grid-template-rows:auto 1fr auto; min-height:100vh; }
-  header { padding:28px 6vw; letter-spacing:.35em; font-size:13px; text-transform:uppercase; opacity:.8; }
-  main { display:grid; grid-template-columns:1fr 1fr; }
-  .door { position:relative; display:flex; flex-direction:column; justify-content:flex-end; padding:6vw; min-height:60vh;
-          text-decoration:none; color:inherit; overflow:hidden; }
-  .door::before { content:""; position:absolute; inset:0; transition:transform .8s cubic-bezier(.2,.7,.2,1); }
-  .events::before { background:radial-gradient(120% 90% at 20% 10%, #3a2f20 0%, #14130f 70%); }
-  .limon::before { background:radial-gradient(120% 90% at 80% 10%, #2f5d43 0%, #12201a 75%); }
-  .door:hover::before { transform:scale(1.06); }
-  .door > * { position:relative; }
-  .tag { font-size:12px; letter-spacing:.3em; text-transform:uppercase; opacity:.7; margin-bottom:14px; }
-  h2 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:clamp(40px,6vw,88px); line-height:.95; }
-  .events h2 em { color:#d9b77a; font-style:italic; }
-  .limon h2 em { color:var(--lemon); font-style:italic; }
-  p { margin-top:18px; max-width:28ch; opacity:.8; line-height:1.5; }
-  .soon { margin-top:26px; display:inline-block; border:1px solid currentColor; padding:10px 18px; border-radius:99px;
-          font-size:12px; letter-spacing:.25em; text-transform:uppercase; opacity:.85; }
-  footer { padding:22px 6vw; font-size:13px; opacity:.6; }
-  @media (max-width:720px){ main { grid-template-columns:1fr; } .door { min-height:45vh; } }
+/* Payidar giriş: tek taş cephe, iki kapı. Sol adaçayı yeşili kapı Payidar Events, sağ pudra mavisi kapı Payidar Limonluk.
+   Fare bir kapının üstüne gelince o tarafın tabela ışığı, aplikleri ve iç ışığı yanar, önündeki ağaç rüzgârda sallanır.
+   Tıklanınca kamera kapıya yaklaşır ve ilgili sayfa açılır. Konumlar (yüzde) fotoğrafa göre SC nesnesinde. */
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#0d0f14;overflow:hidden}
+body{font-family:Poppins,system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+.stage{position:fixed;left:50%;top:50%;width:max(100vw,calc(100svh*var(--ar)));height:max(100svh,calc(100vw/var(--ar)));transform:translate(-50%,-50%);transition:transform 1.5s cubic-bezier(.6,.05,.25,1);transform-origin:50% 50%;user-select:none}
+.stage img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.lit{opacity:0;transition:opacity .9s ease,clip-path .01s}
+.lit.ev{-webkit-mask-image:linear-gradient(90deg,#000 44%,transparent 56%);mask-image:linear-gradient(90deg,#000 44%,transparent 56%)}.lit.lm{-webkit-mask-image:linear-gradient(90deg,transparent 44%,#000 56%);mask-image:linear-gradient(90deg,transparent 44%,#000 56%)}
+body.h-ev .lit.ev,body.h-lm .lit.lm,body.go-ev .lit.ev,body.go-lm .lit.lm{opacity:1}
+/* tabela yazıları (gerçek fontla) */
+.sign{position:absolute;display:grid;place-items:center;pointer-events:none;color:#33463F;mix-blend-mode:multiply;transition:filter .9s,color .9s,text-shadow .9s}
+.sign svg{width:78%;height:auto;max-height:86%;opacity:.88;transition:opacity .9s}
+.sign.lm b{font:italic 600 calc(var(--sh)*.46)/1 Fraunces,Georgia,serif;color:#1d3f86;letter-spacing:-.01em;white-space:nowrap}
+.sign.lm .lmw{display:grid;justify-items:center;gap:calc(var(--sh)*.05)}
+.sign.lm .mini{display:block;color:#7a5a08;line-height:0}
+.sign.lm .mini svg{width:auto;height:calc(var(--sh)*.34);max-height:none;opacity:1}
+body.h-ev .sign.ev,body.go-ev .sign.ev,body.h-lm .sign.lm,body.go-lm .sign.lm{filter:drop-shadow(0 0 6px rgba(255,214,140,.65)) brightness(1.08)}
+/* ışık kaynakları */
+.glow{position:absolute;border-radius:50%;pointer-events:none;mix-blend-mode:screen;opacity:0;transition:opacity .9s ease;background:radial-gradient(circle,rgba(255,226,160,.95) 0,rgba(255,190,100,.45) 18%,rgba(255,170,80,.12) 45%,transparent 70%)}
+.glow.cone{border-radius:50%;background:radial-gradient(50% 60% at 50% 22%,rgba(255,228,170,.5),rgba(255,206,130,.16) 55%,transparent 75%)}
+body.h-ev .glow.ev,body.go-ev .glow.ev,body.h-lm .glow.lm,body.go-lm .glow.lm{opacity:1;animation:flick 3.6s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:1}47%{opacity:.92}50%{opacity:.82}53%{opacity:.95}}
+/* sütunlara tırmanan limonlu, begonvilli sarmaşık */
+.vine{position:absolute;pointer-events:none;filter:brightness(.74) saturate(.85) drop-shadow(3px 8px 6px rgba(40,30,20,.45));transition:filter .9s;-webkit-mask-composite:source-in;mask-composite:intersect}
+.vine img{width:100%;height:auto;display:block}
+.vine .vsway{transform-origin:50% 100%;animation:vidle 9s ease-in-out infinite}
+body.h-ev .vine.ev,body.h-lm .vine.lm,body.h-ev .vine.mid,body.h-lm .vine.mid,body.go-ev .vine.ev,body.go-lm .vine.lm{filter:brightness(1) saturate(1) drop-shadow(3px 8px 6px rgba(40,30,20,.45))}
+body.h-ev .vine.ev .vsway,body.h-lm .vine.lm .vsway,body.h-ev .vine.mid .vsway,body.h-lm .vine.mid .vsway{animation:vsway 4.2s ease-in-out infinite}
+@keyframes vidle{0%,100%{transform:skewX(0)}50%{transform:skewX(.25deg)}}
+@keyframes vsway{0%,100%{transform:skewX(-.6deg)}50%{transform:skewX(.7deg)}}
+.pot{position:absolute;pointer-events:none;filter:brightness(.8) drop-shadow(0 10px 8px rgba(0,0,0,.4));transition:filter .9s}
+.pot.front{filter:brightness(.8)}
+.pot img{width:100%;height:auto;display:block}
+body.h-ev .pot.ev,body.h-lm .pot.lm,body.h-ev .pot.mid,body.h-lm .pot.mid{filter:brightness(1) drop-shadow(0 10px 8px rgba(0,0,0,.4))}
+body.h-ev .pot.front.mid,body.h-lm .pot.front.mid{filter:brightness(1)}
+/* ağaçlar */
+.tree{position:absolute;pointer-events:none;transform-origin:50% 96%;filter:brightness(.78) saturate(.9) drop-shadow(0 18px 16px rgba(0,0,0,.45));transition:filter .9s}
+.tree img{width:100%;height:auto;display:block}
+.tree::after{content:"";position:absolute;left:12%;right:12%;bottom:-1.5%;height:5%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);z-index:-1}
+.tree .crown{transform-origin:50% 100%}
+body.h-ev .tree.ev,body.go-ev .tree.ev,body.h-lm .tree.lm,body.go-lm .tree.lm{filter:brightness(1) saturate(1) drop-shadow(0 18px 16px rgba(0,0,0,.45))}
+body.h-ev .tree.ev .sway,body.h-lm .tree.lm .sway{animation:sway 2.6s ease-in-out infinite}
+.tree .sway{transform-origin:50% 92%;animation:idle 7s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.6deg) skewX(.6deg)}50%{transform:rotate(1.8deg) skewX(-.8deg)}}
+@keyframes idle{0%,100%{transform:rotate(-.3deg)}50%{transform:rotate(.35deg)}}
+/* tıklanabilir kapı alanları */
+.hot{position:absolute;cursor:pointer;border-radius:999px 999px 6px 6px;outline:none}
+.hot:focus-visible{box-shadow:0 0 0 3px #fff}
+/* alt etiketler */
+.labels{position:fixed;left:0;right:0;bottom:0;z-index:10;display:grid;grid-template-columns:1fr 1fr;pointer-events:none;background:linear-gradient(0deg,rgba(8,10,16,.78),rgba(8,10,16,.25) 70%,transparent)}
+.lab{pointer-events:auto;display:grid;justify-items:center;text-align:center;gap:4px;padding:18px 4vw 18px;transition:transform .5s}
+.lab p{display:none}
+.lab>small{font:600 11px/1 Poppins;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.lab h2{font:600 clamp(20px,1.8vw,28px)/1.05 Poppins}
+.lab.lm h2{font:italic 600 clamp(24px,2.2vw,34px)/1 Fraunces,Georgia,serif;color:#FFE27A}
+.lab p{font-size:14px;color:rgba(255,255,255,.8);max-width:38ch}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.b{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 14px Poppins;text-decoration:none;color:#111;background:#fff;cursor:pointer;transition:transform .2s,background .3s}
+.lab.ev .b.main{background:#A9C7BA}.lab.lm .b.main{background:linear-gradient(180deg,#FFD83A,#EDBE12);color:#071A47}
+.b.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.8)}
+.b:hover{transform:translateY(-1px)}
+body.h-ev .lab.ev,body.h-lm .lab.lm{transform:translateY(-4px)}
+.top{position:fixed;inset:0 0 auto;z-index:12;display:flex;justify-content:space-between;align-items:center;padding:14px 3vw;pointer-events:none}
+.top>*{pointer-events:auto}
+.brand{font:600 12px/1 Poppins;letter-spacing:.32em;text-transform:uppercase;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);padding:10px 16px;border-radius:999px}
+.langs{display:flex;gap:4px;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);border-radius:999px;padding:4px}
+.langs button{border:0;background:none;color:#fff;font:600 12px Poppins;padding:7px 11px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed=true]{background:#fff;color:#111}
+.swipe{display:none;position:fixed;left:50%;transform:translateX(-50%);z-index:15;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);color:#fff;font:600 13px Poppins;white-space:nowrap;pointer-events:none;transition:opacity .5s}
+.swipe i{display:inline-block;animation:nudge 1.4s ease-in-out infinite;font-style:normal}
+.swipe i:last-child{animation-direction:reverse}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
+.swipe.gone{opacity:0}
+.dots{display:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:15;gap:8px}
+.dots b{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:background .3s,width .3s}
+.dots b.on{background:#fff;width:22px;border-radius:4px}
+@media (max-width:760px){.dots{display:flex}}
+.tems{position:fixed;left:3vw;bottom:10px;z-index:11;margin:0;font:400 11px Poppins;color:rgba(255,255,255,.6);pointer-events:none}
+@media (max-width:760px){.tems{position:static;text-align:center;padding:0 0 70px}}
+.veil{position:fixed;inset:0;z-index:20;pointer-events:none;opacity:0;transition:opacity .8s ease .55s;background:#fff6e4}
+body.go-ev .veil,body.go-lm .veil{opacity:1}
+[dir=rtl] .lab h2{font-family:"Noto Kufi Arabic"}
+@media (max-width:760px){
+ .lab p{display:block}
+ html,body{overflow:auto;height:auto}
+ .stage{display:none}
+ .labels{position:relative;display:flex;grid-template-columns:none;background:none;padding-top:58px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .labels::-webkit-scrollbar{display:none}
+ .lab{flex:0 0 100vw;scroll-snap-align:center;padding:0 0 26px;gap:8px;align-content:start}
+ .swipe{display:flex}
+ .pan{position:relative;width:100vw;height:calc(100vw*2/var(--ar));overflow:hidden;margin-bottom:14px}
+ .pan .stage{display:block;position:absolute;top:0;left:0;transform:none;width:200vw;height:calc(200vw/var(--ar));transition:none}
+ .lab.lm .pan .stage{left:-100vw}
+ .pan .hot{pointer-events:auto}
+ .lab small,.lab h2,.lab p,.lab .btns{margin-inline:6vw}
+}
+@media (prefers-reduced-motion:reduce){.tree .sway{animation:none!important}.stage{transition:none}}
 </style>
 </head>
 <body>
-<header>Payidar · Şanlıurfa</header>
-<main>
-  <a class="door events" href="#" aria-label="Payidar Events">
-    <span class="tag">Organizasyon</span>
-    <h2>Payidar<br><em>Events</em></h2>
-    <p>Söz, nişan, kına, düğün ve kurumsal etkinlikler.</p>
-    <span class="soon">Çok yakında</span>
-  </a>
-  <a class="door limon" href="#" aria-label="Payidar Limonluk">
-    <span class="tag">Kafe</span>
-    <h2>Payidar<br><em>Limonluk</em></h2>
-    <p>Limon ağaçlarının altında kahve, limonata ve tatlı.</p>
-    <span class="soon">Çok yakında</span>
-  </a>
-</main>
-<footer>© 2026 Payidar · payidarevent.com.tr</footer>
+<header class="top"><span class="brand">Payidar · Şanlıurfa</span>
+ <div class="langs" role="group" aria-label="Dil"><button data-l="tr" aria-pressed="true">TR</button><button data-l="en" aria-pressed="false">EN</button><button data-l="ar" aria-pressed="false">AR</button></div></header>
+<div class="stage" id="stage"></div>
+<div class="labels">
+ <div class="lab ev" data-side="ev"><small data-t="evk">Organizasyon</small><h2>Payidar Events</h2><p data-t="evp">Doğum günü, söz, nişan, kına, düğün, açılış ve kurumsal organizasyonlar.</p><div class="btns"><a class="b main" data-go="ev" href="#" data-t="evb">Kapıdan girin →</a></div></div>
+ <div class="lab lm" data-side="lm"><small data-t="lmk">Coffee &amp; Event</small><h2>Payidar Limonluk</h2><p data-t="lmp">Kendine özgü tasarımıyla doğum günleri, bride to be partileri ve keyifli molalar için.</p><div class="btns"><a class="b main" data-go="lm" href="#" data-t="lmb">Kapıdan girin →</a><a class="b ghost" data-go="menu" href="#" data-t="menu">Menü</a></div></div>
+</div>
+<div class="swipe" id="swipe" aria-hidden="true"><i>←</i><span data-t="swipe">Sola sağa kaydır</span><i>→</i></div>
+<div class="dots" aria-hidden="true"><b class="on"></b><b></b></div>
+<p class="tems" data-t="tems">Görseller temsilidir.</p>
+<div class="veil"></div>
+<script>
+/* Fotoğraf ve konumlar (yüzde, fotoğrafa göre). */
+const SC={"W": 1376, "H": 768, "img": "/assets/giris/cephe-kapali.webp", "lit": "/assets/giris/cephe-acik.webp", "signs": {"ev": [14.898, 16.927, 27.834, 10.417], "lm": [57.485, 16.927, 27.689, 10.417]}, "doors": {"ev": [15.552, 33.594, 27.471, 49.74], "lm": [57.122, 33.594, 27.616, 49.74]}, "glows": [[7.703, 40.885, 9.012, 16.146, "ev", ""], [40.698, 40.885, 9.012, 16.146, "ev", ""], [50.509, 40.885, 9.012, 16.146, "lm", ""], [83.43, 40.885, 9.012, 16.146, "lm", ""]], "trees": {"ev": [8.409, 50.781, 11.67, "/assets/giris/agac-zeytin.webp"], "lm": [78.496, 61.198, 14.52, "/assets/giris/agac-limon.webp"]}, "vines": [[44.037, 22.494, 12.071, "mid", 0, [[9.66, 47.27], [90.94, 47.27]]], [1.232, 22.494, 12.071, "ev", 1, [[90.94, 47.27]]], [86.697, 22.494, 12.071, "lm", 0, [[10.26, 47.27]]]], "pots": [[46.003, 76.129, 8.14, "mid"], [3.198, 76.129, 8.14, "ev"], [88.663, 76.129, 8.14, "lm"]]};
+const LOGO=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 785.8 130.0" aria-hidden="true"><g transform="translate(6.00 4.00) scale(1.2292)" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M45 62 C 38 30, 62 14, 75 14 C 88 14, 112 30, 105 62"/><path d="M75 14 V62 M60 20 C 54 34, 54 50, 58 62 M90 20 C 96 34, 96 50, 92 62"/>
+<path d="M68.5 13.6 L71 8 L75 11.5 L79 8 L81.5 13.6"/><circle cx="75" cy="4.6" r="1.7" fill="currentColor" stroke="none"/>
+<path d="M18 44 C 22 52, 30 59.5, 42 62 H108 C 120 59.5, 132 50, 140 40"/>
+<circle cx="48" cy="78" r="15"/><circle cx="102" cy="78" r="15"/>
+<path d="M48 64 V92 M34 78 H62 M38.1 68.1 L57.9 87.9 M57.9 68.1 L38.1 87.9 M102 64 V92 M88 78 H116 M92.1 68.1 L111.9 87.9 M111.9 68.1 L92.1 87.9" stroke-width="1.722"/>
+<circle cx="48" cy="78" r="2.6" fill="currentColor" stroke="none"/><circle cx="102" cy="78" r="2.6" fill="currentColor" stroke="none"/></g><path fill="currentColor" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M548.08 38.69H551.27Q568.08 38.69 578.38 49.74Q588.67 60.79 588.67 76.24Q588.67 91.69 578.42 102.69Q568.17 113.69 551.27 113.69H548.08ZM552.08 41.69H551.27V110.59H552.08Q566.67 110.59 576.02 100.49Q585.38 90.39 585.38 76.24Q585.38 62.09 576.02 51.89Q566.67 41.69 552.08 41.69ZM749.57 38.69H753.88Q763.57 38.69 770.92 45.84Q778.27 52.99 778.27 62.64Q778.27 72.29 770.77 79.39Q763.27 86.49 754.67 86.49H753.97L779.77 113.69H775.47L752.77 89.89V113.69H749.57ZM220.38 38.69H223.68Q234.07 38.69 241.38 45.84Q248.68 52.99 248.68 62.69Q248.68 72.39 241.12 79.39Q233.57 86.39 224.48 86.39H223.68V113.69H220.38ZM752.77 83.59H754.57Q762.67 83.59 768.87 77.39Q775.07 71.19 775.07 62.69Q775.07 54.19 768.67 47.89Q762.27 41.59 754.07 41.59H752.77ZM223.68 83.59H224.48Q232.88 83.59 239.12 77.39Q245.38 71.19 245.38 62.69Q245.38 54.19 239.03 47.89Q232.68 41.59 224.48 41.59H223.68ZM633.13 114.54 629.62 112.84 639.02 93.44 647.75 75.44 663.18 43.58 665.87 38.04 666.46 38.32 666.51 38.29 666.65 38.2 666.8 38.12 666.96 38.06 667.12 38 667.29 37.97 667.46 37.94 667.62 37.94 667.79 37.94 667.96 37.97 668.13 38 668.29 38.06 668.45 38.12 668.6 38.2 668.74 38.29 668.79 38.32 669.38 38.04 672.07 43.58 687.5 75.44 696.23 93.44 705.63 112.84 702.12 114.54 692.72 95.15 684 77.14 668.56 45.28 667.62 43.36 651.25 77.14 642.53 95.15ZM291.93 114.54 288.42 112.84 291.11 107.3 297.82 93.44 306.55 75.44 315.27 57.43 321.99 43.58 324.67 38.04 325.26 38.32 325.31 38.29 325.45 38.2 325.6 38.12 325.76 38.06 325.92 38 326.09 37.97 326.26 37.94 326.42 37.94 326.59 37.94 326.76 37.97 326.93 38 327.09 38.06 327.25 38.12 327.4 38.2 327.54 38.29 327.59 38.32 328.18 38.04 330.86 43.58 337.58 57.43 346.3 75.44 355.03 93.44 361.74 107.3 364.43 112.84 360.92 114.54 358.24 109 351.52 95.15 342.8 77.14 334.07 59.13 326.42 43.36 325.49 45.28 318.78 59.13 310.05 77.14 301.33 95.15ZM428.98 113.69H425.67V83.69L402.88 38.69H406.48L427.58 80.19L448.27 38.69H451.27L428.98 83.69ZM495.27 38.69H498.58V113.69H495.27ZM326.42 80.69 332.42 89.69 326.42 98.69 320.42 89.69ZM667.62 80.69 673.62 89.69 667.62 98.69 661.62 89.69ZM496.93 13.69 502.43 21.69 496.93 29.69 491.43 21.69Z"/></svg>`;
+const st=document.getElementById('stage');document.documentElement.style.setProperty('--ar',SC.W/SC.H);
+const pc=(r)=>`left:${r[0]}%;top:${r[1]}%;width:${r[2]}%;height:${r[3]}%`;
+let h=`<img class="bg" src="${SC.img}" alt="Payidar'ın taş cephesi: solda adaçayı yeşili Payidar Events kapısı, sağda pudra mavisi Payidar Limonluk kapısı" fetchpriority="high">`;
+for(const s of ['ev','lm'])h+=`<img class="bg lit ${s}" src="${SC.lit}" alt="" loading="eager">`;
+for(const q of (SC.pots||[]))h+=`<div class="pot back ${q[3]}" style="left:${q[0]}%;top:${q[1]}%;width:${q[2]}%"><img src="/assets/giris/saksi.webp" alt=""></div>`;
+for(const v of (SC.vines||[])){const m=v[5].map(p=>`radial-gradient(ellipse 15% 7.5% at ${p[0]}% ${p[1]}%,transparent 50%,#000 100%)`).join(',');
+ h+=`<div class="vine ${v[3]}" style="left:${v[0]}%;top:${v[1]}%;width:${v[2]}%;${m?`-webkit-mask-image:${m};mask-image:${m};`:''}"><div class="vsway"><img src="/assets/giris/sarmasik.webp" alt="" style="${v[4]?'transform:scaleX(-1)':''}"></div></div>`}
+for(const q of (SC.pots||[]))h+=`<div class="pot front ${q[3]}" style="left:${q[0]}%;top:${q[1]}%;width:${q[2]}%"><img src="/assets/giris/saksi-on.webp" alt=""></div>`;
+for(const g of SC.glows)h+=`<i class="glow ${g[4]} ${g[5]||''}" style="${pc(g)}"></i>`;
+h+=`<div class="sign ev" style="${pc(SC.signs.ev)};--sh:${SC.signs.ev[3]*SC.H/100}px">${LOGO}</div>`;
+h+=`<div class="sign lm" style="${pc(SC.signs.lm)}"><div class="lmw"><span class="mini">${LOGO}</span><b>Limonluk</b></div></div>`;
+for(const s of ['ev','lm']){const t=SC.trees[s];if(t)h+=`<div class="tree ${s}" style="left:${t[0]}%;top:${t[1]}%;width:${t[2]}%"><div class="sway"><img src="${t[3]}" alt=""></div></div>`}
+for(const s of ['ev','lm'])h+=`<a class="hot" data-go="${s}" href="#" style="${pc(SC.doors[s])}" aria-label="${s==='ev'?'Payidar Events':'Payidar Limonluk'} kapısı"></a>`;
+st.innerHTML=h;
+/* telefonda: her kapı kendi panelinde, ışıklar kendiliğinden yanar */
+const mob=matchMedia('(max-width:760px)');
+/* telefonda: ekrandaki kapının ışıkları yanar, diğeri söner */
+let yakT=null,son=null;
+function sira(){const l=document.querySelector('.labels');return Math.abs(Math.round(l.scrollLeft/Math.max(1,l.clientWidth)))?'lm':'ev'}
+function yak(k){if(!mob.matches||k===son)return;son=k;clearTimeout(yakT);document.body.classList.remove('h-ev','h-lm');yakT=setTimeout(()=>document.body.classList.add('h-'+k),350)}
+function paneller(){document.querySelectorAll('.pan').forEach(p=>p.remove());if(!mob.matches)return;
+ document.querySelectorAll('.lab').forEach(l=>{const p=document.createElement('div');p.className='pan';const c=st.cloneNode(true);c.removeAttribute('id');p.appendChild(c);l.prepend(p)});
+ document.body.classList.remove('h-ev','h-lm');setTimeout(()=>yak(sira()),800);boy()}
+mob.addEventListener('change',paneller);paneller();
+/* kaydırma ipucu ve noktalar */
+const lb=document.querySelector('.labels'),sw=document.getElementById('swipe'),dt=document.querySelectorAll('.dots b');
+function ipucu(){if(!mob.matches)return;const p=document.querySelector('.pan');if(p){const r=p.getBoundingClientRect();sw.style.top=(r.top+r.height-52)+'px'}}
+lb.addEventListener('scroll',()=>{const i=Math.round(lb.scrollLeft/Math.max(1,lb.clientWidth));dt.forEach((d,k)=>d.classList.toggle('on',k===Math.abs(i)));if(Math.abs(lb.scrollLeft)>20)sw.classList.add('gone');yak(i?'lm':'ev')},{passive:true});
+addEventListener('resize',ipucu);setTimeout(ipucu,60);setTimeout(()=>sw.classList.add('gone'),7000);
+/* tabela yazı boyunu sahne boyuna bağla */
+function boy(){const r=st.getBoundingClientRect();document.querySelectorAll('.sign').forEach(s=>s.style.setProperty('--sh',s.getBoundingClientRect().height+'px'))}
+addEventListener('resize',boy);requestAnimationFrame(boy);
+/* fare hangi kapıdaysa o taraf yanar (yarı ekran da sayılır) */
+const set=s=>{document.body.classList.toggle('h-ev',s==='ev');document.body.classList.toggle('h-lm',s==='lm')};
+addEventListener('pointermove',e=>{if(mob.matches||document.body.className.includes('go-'))return;const r=st.getBoundingClientRect();const x=(e.clientX-r.left)/r.width;set(x<.5?'ev':'lm')});
+document.addEventListener('pointerleave',()=>{if(!mob.matches)set('')});
+document.querySelectorAll('[data-side]').forEach(l=>l.addEventListener('pointerenter',()=>set(l.dataset.side)));
+/* bağlantılar */
+const CANLI=/payidarevent\.com\.tr$/.test(location.hostname);
+const U={ev:CANLI?'/events/':'https://claude.ai/artifact/RGZCpKYponrrPwYCAS95S2',lm:CANLI?'/limonluk/':'https://claude.ai/artifact/9rqJafadB6vpc1bjLzPjEB',menu:CANLI?'/limonluk/menu/':'https://claude.ai/artifact/9rqJafadB6vpc1bjLzPjEB#lezzetler'};
+document.querySelectorAll('[data-go]').forEach(a=>a.href=U[a.dataset.go]);
+const git=u=>{try{window.top.location.href=u}catch(e){window.open(u,'_blank','noopener')}};
+let gid=false;
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a||gid)return;e.preventDefault();const k=a.dataset.go;
+ if(k==='menu'||matchMedia('(prefers-reduced-motion: reduce)').matches||innerWidth<=760){git(U[k]);return}
+ gid=true;set(k);document.body.classList.add('go-'+k);
+ const d=SC.doors[k],cx=d[0]+d[2]/2,cy=d[1]+d[3]*.55;
+ st.style.transformOrigin=`${cx}% ${cy}%`;st.style.transform=`translate(-50%,-50%) scale(2.6)`;
+ setTimeout(()=>{git(U[k]);setTimeout(()=>{st.style.transform='';document.body.classList.remove('go-'+k);gid=false},900)},1450)});
+/* dil */
+const T={en:{evk:'Event company',evp:'Birthdays, promise and engagement ceremonies, henna nights, weddings, openings and corporate events.',evb:'Step inside →',tems:'Images are for illustration.',swipe:'Swipe left or right',lmk:'Coffee & Event',lmp:'A one-of-a-kind venue for birthdays, bride-to-be parties and slow afternoons.',lmb:'Step inside →',menu:'Menu'},
+ ar:{evk:'تنظيم المناسبات',evp:'أعياد الميلاد والطلبة والخطوبة وليالي الحناء والأعراس والافتتاحات ومناسبات الشركات.',evb:'ادخل من الباب ←',tems:'الصور للتوضيح فقط.',swipe:'اسحب يميناً أو يساراً',lmk:'قهوة ومناسبات',lmp:'قاعة فريدة لأعياد الميلاد وحفلات العروس والجلسات الهادئة.',lmb:'ادخل من الباب ←',menu:'القائمة'}};
+const TR={};document.querySelectorAll('[data-t]').forEach(e=>TR[e.dataset.t]=e.innerHTML);T.tr=TR;
+function dil(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{const v=(T[l]||{})[e.dataset.t];if(v)e.innerHTML=v});document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));try{localStorage.setItem('pk_lang',l)}catch(e){}}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>dil(b.dataset.l));
+try{const s=localStorage.getItem('pk_lang');if(s&&s!=='tr')dil(s)}catch(e){}
+</script>
 </body>
 </html>

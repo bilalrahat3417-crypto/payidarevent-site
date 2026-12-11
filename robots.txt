@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /events/giris/
+Disallow: /kaynak/
+
+Sitemap: https://payidarevent.com.tr/sitemap.xml
