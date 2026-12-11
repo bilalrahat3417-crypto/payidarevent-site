@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payidar — Events & Limonluk · Şanlıurfa</title>
+<meta name="description" content="Payidar Events organizasyon ve Payidar Limonluk kafe. Şanlıurfa. Çok yakında.">
+<style>
+  :root { --ink:#14130f; --cream:#f6f1e6; --lemon:#e9c93b; --leaf:#2f5d43; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background:var(--ink); color:var(--cream);
+         display:grid; grid-template-rows:auto 1fr auto; min-height:100vh; }
+  header { padding:28px 6vw; letter-spacing:.35em; font-size:13px; text-transform:uppercase; opacity:.8; }
+  main { display:grid; grid-template-columns:1fr 1fr; }
+  .door { position:relative; display:flex; flex-direction:column; justify-content:flex-end; padding:6vw; min-height:60vh;
+          text-decoration:none; color:inherit; overflow:hidden; }
+  .door::before { content:""; position:absolute; inset:0; transition:transform .8s cubic-bezier(.2,.7,.2,1); }
+  .events::before { background:radial-gradient(120% 90% at 20% 10%, #3a2f20 0%, #14130f 70%); }
+  .limon::before { background:radial-gradient(120% 90% at 80% 10%, #2f5d43 0%, #12201a 75%); }
+  .door:hover::before { transform:scale(1.06); }
+  .door > * { position:relative; }
+  .tag { font-size:12px; letter-spacing:.3em; text-transform:uppercase; opacity:.7; margin-bottom:14px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:clamp(40px,6vw,88px); line-height:.95; }
+  .events h2 em { color:#d9b77a; font-style:italic; }
+  .limon h2 em { color:var(--lemon); font-style:italic; }
+  p { margin-top:18px; max-width:28ch; opacity:.8; line-height:1.5; }
+  .soon { margin-top:26px; display:inline-block; border:1px solid currentColor; padding:10px 18px; border-radius:99px;
+          font-size:12px; letter-spacing:.25em; text-transform:uppercase; opacity:.85; }
+  footer { padding:22px 6vw; font-size:13px; opacity:.6; }
+  @media (max-width:720px){ main { grid-template-columns:1fr; } .door { min-height:45vh; } }
+</style>
+</head>
+<body>
+<header>Payidar · Şanlıurfa</header>
+<main>
+  <a class="door events" href="#" aria-label="Payidar Events">
+    <span class="tag">Organizasyon</span>
+    <h2>Payidar<br><em>Events</em></h2>
+    <p>Söz, nişan, kına, düğün ve kurumsal etkinlikler.</p>
+    <span class="soon">Çok yakında</span>
+  </a>
+  <a class="door limon" href="#" aria-label="Payidar Limonluk">
+    <span class="tag">Kafe</span>
+    <h2>Payidar<br><em>Limonluk</em></h2>
+    <p>Limon ağaçlarının altında kahve, limonata ve tatlı.</p>
+    <span class="soon">Çok yakında</span>
+  </a>
+</main>
+<footer>© 2026 Payidar · payidarevent.com.tr</footer>
+</body>
+</html>
