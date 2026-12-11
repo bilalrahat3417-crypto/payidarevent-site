@@ -552,6 +552,30 @@
    }
   },
   {
+   "id": "fistikli-latte",
+   "ad": "Fıstıklı Latte",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Antep fıstığı kreması, süt ve espresso katmanları; üzerinde dövülmüş fıstık.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/fistikli-latte.webp"
+   }
+  },
+  {
+   "id": "lotus-latte",
+   "ad": "Lotus Latte",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Karamelize bisküvi kreması, süt ve espresso; üzerinde bisküvi kırıntıları.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/lotus-latte.webp"
+   }
+  },
+  {
    "id": "spanish-latte",
    "ad": "Spanish Latte",
    "kategori": "Özel Kahveler",
