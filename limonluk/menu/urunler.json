@@ -406,6 +406,18 @@
    }
   },
   {
+   "id": "double-espresso",
+   "ad": "Double Espresso",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Çift shot espresso; daha güçlü, daha uzun süren bir aroma.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/double-espresso.webp"
+   }
+  },
+  {
    "id": "americano",
    "ad": "Americano",
    "kategori": "Sıcak Kahveler",
@@ -417,6 +429,138 @@
     "kapak": "360/americano/kapak.webp",
     "dongu_webm": "360/americano/dongu.webm",
     "dongu_mp4": "360/americano/dongu.mp4"
+   }
+  },
+  {
+   "id": "filtre-kahve",
+   "ad": "Filtre Kahve",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Günün çekirdeğiyle yavaşça demlenen, berrak ve dengeli filtre kahve.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/filtre-kahve.webp"
+   }
+  },
+  {
+   "id": "cortado",
+   "ad": "Cortado",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Eşit oranda espresso ve az miktarda ipeksi süt; güçlü ama yumuşak.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/cortado.webp"
+   }
+  },
+  {
+   "id": "macchiato",
+   "ad": "Macchiato",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Bir shot espressonun üzerine bir kaşık süt köpüğü; espressoya 'leke' kadar süt.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/macchiato.webp"
+   }
+  },
+  {
+   "id": "cappuccino",
+   "ad": "Cappuccino",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Espresso, sıcak süt ve bol, kadifemsi süt köpüğü; klasik İtalyan dengesi.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/cappuccino.webp"
+   }
+  },
+  {
+   "id": "flat-white",
+   "ad": "Flat White",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Çift shot espresso ve ince, parlak mikro köpüklü süt; kahve tadı ön planda.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/flat-white.webp"
+   }
+  },
+  {
+   "id": "latte",
+   "ad": "Caffè Latte",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Espresso ve bol sıcak süt, üzerinde ince bir köpük katmanı; yumuşak ve kremamsı.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/latte.webp"
+   }
+  },
+  {
+   "id": "mocha",
+   "ad": "Mocha",
+   "kategori": "Sıcak Kahveler",
+   "aciklama": "Espresso, sıcak süt ve bitter çikolata; üzerinde krema ve çikolata sosu.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/mocha.webp"
+   }
+  },
+  {
+   "id": "latte-macchiato",
+   "ad": "Latte Macchiato",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Sıcak sütün üzerine yavaşça dökülen espresso; camda süt, kahve ve köpükten oluşan üç katman.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/latte-macchiato.webp"
+   }
+  },
+  {
+   "id": "karamel-macchiato",
+   "ad": "Karamel Macchiato",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Vanilyalı süt, katman katman espresso ve üzerinde ızgara desenli karamel sos.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/karamel-macchiato.webp"
+   }
+  },
+  {
+   "id": "beyaz-cikolatali-mocha",
+   "ad": "Beyaz Çikolatalı Mocha",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Beyaz çikolata, sıcak süt ve espresso; krema ve beyaz çikolata talaşıyla.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/beyaz-cikolatali-mocha.webp"
+   }
+  },
+  {
+   "id": "spanish-latte",
+   "ad": "Spanish Latte",
+   "kategori": "Özel Kahveler",
+   "aciklama": "Yoğunlaştırılmış süt, sıcak süt ve espresso; tatlı ve kadifemsi katmanlar.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "foto/spanish-latte.webp"
    }
   }
  ],
