@@ -1,336 +1,349 @@
 {
-  "marka": "Payidar Limonluk",
-  "para_birimi": "TRY",
-  "guncelleme": "2026-12-11",
-  "kategoriler": [
-    "Cheesecake'ler",
-    "Pastalar",
-    "Sufleler",
-    "Makaron & Donut & Berliner",
-    "İçecekler"
-  ],
-  "urunler": [
-    {
-      "id": "san-sebastian",
-      "ad": "San Sebastian",
-      "kategori": "Cheesecake'ler",
-      "aciklama": "Yüksek ısıda pişirilerek karamelize edilmiş üst yüzeyi ve ipeksi, kremamsı iç dokusuyla Bask usulü klasik. Her lokmada yanık karamelin hafif acılığı ile yumuşak peynir tadı buluşuyor.",
-      "gramaj": 180,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/san-sebastian/kapak.webp",
-        "dongu_webm": "360/san-sebastian/dongu.webm",
-        "dongu_mp4": "360/san-sebastian/dongu.mp4"
-      }
-    },
-    {
-      "id": "fistikli-san-sebastian",
-      "ad": "Fıstıklı San Sebastian",
-      "kategori": "Cheesecake'ler",
-      "aciklama": "Karamelize üst yüzeyli Bask cheesecake'in Antep fıstığıyla zenginleşen hali. Kremamsı dokusunda fıstığın aroması nazikçe hissediliyor.",
-      "gramaj": 185,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/fistikli-san-sebastian/kapak.webp",
-        "dongu_webm": "360/fistikli-san-sebastian/dongu.webm",
-        "dongu_mp4": "360/fistikli-san-sebastian/dongu.mp4"
-      }
-    },
-    {
-      "id": "firin-cheesecake-frambuazli",
-      "ad": "Fırın Cheesecake Frambuazlı",
-      "kategori": "Cheesecake'ler",
-      "aciklama": "Çıtır bisküvi tabanı üzerinde fırında pişmiş yoğun cheesecake, parlak frambuaz sosuyla taçlanıyor. Tatlı ve ekşi dengesi tam yerinde.",
-      "gramaj": 160,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/firin-cheesecake-frambuazli/kapak.webp",
-        "dongu_webm": "360/firin-cheesecake-frambuazli/dongu.webm",
-        "dongu_mp4": "360/firin-cheesecake-frambuazli/dongu.mp4"
-      }
-    },
-    {
-      "id": "soguk-cheesecake-limonlu",
-      "ad": "Soğuk Cheesecake Limonlu",
-      "kategori": "Cheesecake'ler",
-      "aciklama": "Bisküvi taban üzerinde hafif, serinletici bir krema ve ferah limon katmanı. Limonluk'un imza ferahlığını taşıyan bir lezzet.",
-      "gramaj": 200,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/soguk-cheesecake-limonlu/kapak.webp",
-        "dongu_webm": "360/soguk-cheesecake-limonlu/dongu.webm",
-        "dongu_mp4": "360/soguk-cheesecake-limonlu/dongu.mp4"
-      }
-    },
-    {
-      "id": "soguk-cheesecake-frambuazli",
-      "ad": "Soğuk Cheesecake Frambuazlı",
-      "kategori": "Cheesecake'ler",
-      "aciklama": "Pişirilmeden hazırlanan yumuşacık cheesecake, canlı frambuaz jölesiyle tamamlanıyor. Hafif, meyveli ve taze.",
-      "gramaj": 200,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/soguk-cheesecake-frambuazli/kapak.webp",
-        "dongu_webm": "360/soguk-cheesecake-frambuazli/dongu.webm",
-        "dongu_mp4": "360/soguk-cheesecake-frambuazli/dongu.mp4"
-      }
-    },
-    {
-      "id": "kalpli-mono-pasta",
-      "ad": "Kalpli Mono Pasta",
-      "kategori": "Pastalar",
-      "aciklama": "Kırmızı kadife kırıntılarla kaplı, papatya süslemeli kalp formunda tek kişilik pasta. Paylaşmak istemeyeceğiniz kadar zarif.",
-      "gramaj": 250,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/kalpli-mono-pasta/kapak.webp",
-        "dongu_webm": "360/kalpli-mono-pasta/dongu.webm",
-        "dongu_mp4": "360/kalpli-mono-pasta/dongu.mp4"
-      }
-    },
-    {
-      "id": "makaronlu-mono-pasta",
-      "ad": "Makaronlu Mono Pasta",
-      "kategori": "Pastalar",
-      "aciklama": "Kek taban üzerinde hafif kremalı mus, kırmızı meyve sosu ve tepesinde çikolata kaplı makaron. Tek kişilik, şık bir ikram.",
-      "gramaj": 250,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/makaronlu-mono-pasta/kapak.webp",
-        "dongu_webm": "360/makaronlu-mono-pasta/dongu.webm",
-        "dongu_mp4": "360/makaronlu-mono-pasta/dongu.mp4"
-      }
-    },
-    {
-      "id": "snickers",
-      "ad": "Snickers",
-      "kategori": "Pastalar",
-      "aciklama": "Çikolatalı kek, karamel ve yer fıstığının sütlü çikolata kaplamayla buluştuğu doyurucu dilim. Sevilen tadın pastane yorumu.",
-      "gramaj": 130,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/snickers/kapak.webp",
-        "dongu_webm": "360/snickers/dongu.webm",
-        "dongu_mp4": "360/snickers/dongu.mp4"
-      }
-    },
-    {
-      "id": "fistik-ruyasi",
-      "ad": "Fıstık Rüyası",
-      "kategori": "Pastalar",
-      "aciklama": "Kakaolu pandispanya katları arasında Antep fıstıklı krema, üzerinde bol fıstık tozu. Fıstık sevenler için hazırlandı.",
-      "gramaj": 170,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/fistik-ruyasi/kapak.webp",
-        "dongu_webm": "360/fistik-ruyasi/dongu.webm",
-        "dongu_mp4": "360/fistik-ruyasi/dongu.mp4"
-      }
-    },
-    {
-      "id": "devis-pasta",
-      "ad": "Devis Pasta",
-      "kategori": "Pastalar",
-      "aciklama": "Katman katman çikolatalı kek ve yoğun çikolata kreması, parlak ganaj kaplamayla. Gerçek çikolata tutkunlarına.",
-      "gramaj": 150,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/devis-pasta/kapak.webp",
-        "dongu_webm": "360/devis-pasta/dongu.webm",
-        "dongu_mp4": "360/devis-pasta/dongu.mp4"
-      }
-    },
-    {
-      "id": "mono-latte",
-      "ad": "Mono Latte",
-      "kategori": "Pastalar",
-      "aciklama": "Kahve aromalı hafif krema, mermer desenli çikolata süsleme ve çıtır fındık kaplı kenarlar. Kahvenizin en iyi eşlikçisi.",
-      "gramaj": 200,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/mono-latte/kapak.webp",
-        "dongu_webm": "360/mono-latte/dongu.webm",
-        "dongu_mp4": "360/mono-latte/dongu.mp4"
-      }
-    },
-    {
-      "id": "tiramisu",
-      "ad": "Tiramisu",
-      "kategori": "Pastalar",
-      "aciklama": "Kahveye doyurulmuş kek katları ve mascarpone kreması, üzerinde ince kakao. İtalyan klasiği, ölçülü bir tatlılıkla.",
-      "gramaj": 130,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/tiramisu/kapak.webp",
-        "dongu_webm": "360/tiramisu/dongu.webm",
-        "dongu_mp4": "360/tiramisu/dongu.mp4"
-      }
-    },
-    {
-      "id": "mozaik-pasta",
-      "ad": "Mozaik Pasta",
-      "kategori": "Pastalar",
-      "aciklama": "Bisküvi ve yoğun kakaolu kremanın soğukta dinlenerek kavuştuğu nostaljik lezzet, çikolata ve fındık süslemeli.",
-      "gramaj": 110,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/mozaik-pasta/kapak.webp",
-        "dongu_webm": "360/mozaik-pasta/dongu.webm",
-        "dongu_mp4": "360/mozaik-pasta/dongu.mp4"
-      }
-    },
-    {
-      "id": "bella-vista",
-      "ad": "Bella Vista",
-      "kategori": "Pastalar",
-      "aciklama": "Çikolatalı kek ve kremanın üzerinde parlak vişneler, çevresinde çikolata talaşı. Kara orman esintili zarif bir dilim.",
-      "gramaj": 200,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/bella-vista/kapak.webp",
-        "dongu_webm": "360/bella-vista/dongu.webm",
-        "dongu_mp4": "360/bella-vista/dongu.mp4"
-      }
-    },
-    {
-      "id": "profiterol-pasta",
-      "ad": "Profiterol Pasta",
-      "kategori": "Pastalar",
-      "aciklama": "Yumuşak çikolatalı kek üzerinde kremalı profiteroller ve akışkan çikolata sos. Sevilen tatlının pasta hali.",
-      "gramaj": 220,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/profiterol-pasta/kapak.webp",
-        "dongu_webm": "360/profiterol-pasta/dongu.webm",
-        "dongu_mp4": "360/profiterol-pasta/dongu.mp4"
-      }
-    },
-    {
-      "id": "baklavali-fistikli-sufle",
-      "ad": "Baklavalı Fıstıklı Sufle",
-      "kategori": "Sufleler",
-      "aciklama": "Çıtır yufka dokusunun içinden akan sıcak Antep fıstığı sosu. Baklava ile sufleyi buluşturan, sıcak servis edilen özel tatlı.",
-      "gramaj": 130,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/baklavali-fistikli-sufle/kapak.webp",
-        "dongu_webm": "360/baklavali-fistikli-sufle/dongu.webm",
-        "dongu_mp4": "360/baklavali-fistikli-sufle/dongu.mp4"
-      }
-    },
-    {
-      "id": "cikolatali-sufle",
-      "ad": "Çikolatalı Sufle",
-      "kategori": "Sufleler",
-      "aciklama": "Dışı hafif kabuklu, kaşığı daldırınca içinden akan sıcak bitter çikolata. Sıcak servis edilir.",
-      "gramaj": 130,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/cikolatali-sufle/kapak.webp",
-        "dongu_webm": "360/cikolatali-sufle/dongu.webm",
-        "dongu_mp4": "360/cikolatali-sufle/dongu.mp4"
-      }
-    },
-    {
-      "id": "makaron-cesitleri",
-      "ad": "Makaron Çeşitleri",
-      "kategori": "Makaron & Donut & Berliner",
-      "aciklama": "Dışı ince ve çıtır, içi yumuşacık renkli Fransız makaronları. Çeşitler: acıbademli, yabani meyveli, portakallı, yaban mersinli, fıstıklı ve çilekli.",
-      "gramaj": 185,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/makaron-cesitleri/kapak.webp",
-        "dongu_webm": "360/makaron-cesitleri/dongu.webm",
-        "dongu_mp4": "360/makaron-cesitleri/dongu.mp4"
-      }
-    },
-    {
-      "id": "donuts",
-      "ad": "Donuts",
-      "kategori": "Makaron & Donut & Berliner",
-      "aciklama": "Pofuduk hamuru ve renkli kaplamalarıyla günün en neşeli eşlikçisi. Çeşitler: frambuazlı, karamelli, çikolatalı, muzlu ve çilekli.",
-      "gramaj": 100,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/donuts/kapak.webp",
-        "dongu_webm": "360/donuts/dongu.webm",
-        "dongu_mp4": "360/donuts/dongu.mp4"
-      }
-    },
-    {
-      "id": "berliner-cesitleri",
-      "ad": "Berliner Çeşitleri",
-      "kategori": "Makaron & Donut & Berliner",
-      "aciklama": "Yumuşacık mayalı hamurun içi bol dolgulu. Çeşitler: çikolatalı, lotuslu, çilekli, vanilyalı, fıstıklı, kayısılı, frambuazlı ve karamelli.",
-      "gramaj": 130,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/berliner-cesitleri/kapak.webp",
-        "dongu_webm": "360/berliner-cesitleri/dongu.webm",
-        "dongu_mp4": "360/berliner-cesitleri/dongu.mp4"
-      }
-    },
-    {
-      "id": "limonata",
-      "ad": "Limonata",
-      "kategori": "İçecekler",
-      "aciklama": "%100 sıkma limondan hazırlanan, buz gibi servis edilen limonata. Limonluk'un imza ferahlığı.",
-      "gramaj": null,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/limonata/kapak.webp",
-        "dongu_webm": "360/limonata/dongu.webm",
-        "dongu_mp4": "360/limonata/dongu.mp4"
-      }
-    },
-    {
-      "id": "portakal-suyu",
-      "ad": "Portakal Suyu",
-      "kategori": "İçecekler",
-      "aciklama": "%100 sıkma portakal suyu; katkısız, doğal ve vitamin dolu. Soğuk servis edilir.",
-      "gramaj": null,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/portakal-suyu/kapak.webp",
-        "dongu_webm": "360/portakal-suyu/dongu.webm",
-        "dongu_mp4": "360/portakal-suyu/dongu.mp4"
-      }
-    },
-    {
-      "id": "nar-suyu",
-      "ad": "Nar Suyu",
-      "kategori": "İçecekler",
-      "aciklama": "%100 sıkma nar suyu; koyu yakut rengi, hafif mayhoş ve doğal. Soğuk servis edilir.",
-      "gramaj": null,
-      "fiyat": null,
-      "alerjenler": null,
-      "dosyalar": {
-        "kapak": "360/nar-suyu/kapak.webp",
-        "dongu_webm": "360/nar-suyu/dongu.webm",
-        "dongu_mp4": "360/nar-suyu/dongu.mp4"
-      }
-    }
-  ]
+ "marka": "Payidar Limonluk",
+ "para_birimi": "TRY",
+ "guncelleme": "2026-12-11",
+ "kategoriler": [
+  "Cheesecake'ler",
+  "Pastalar",
+  "Sufleler",
+  "Makaron & Donut & Berliner",
+  "Türk Kahveleri",
+  "Sıcak Kahveler",
+  "Özel Kahveler",
+  "İçecekler"
+ ],
+ "urunler": [
+  {
+   "id": "san-sebastian",
+   "ad": "San Sebastian",
+   "kategori": "Cheesecake'ler",
+   "aciklama": "Yüksek ısıda pişirilerek karamelize edilmiş üst yüzeyi ve ipeksi, kremamsı iç dokusuyla Bask usulü klasik. Her lokmada yanık karamelin hafif acılığı ile yumuşak peynir tadı buluşuyor.",
+   "gramaj": 180,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/san-sebastian/kapak.webp",
+    "dongu_webm": "360/san-sebastian/dongu.webm",
+    "dongu_mp4": "360/san-sebastian/dongu.mp4"
+   }
+  },
+  {
+   "id": "fistikli-san-sebastian",
+   "ad": "Fıstıklı San Sebastian",
+   "kategori": "Cheesecake'ler",
+   "aciklama": "Karamelize üst yüzeyli Bask cheesecake'in Antep fıstığıyla zenginleşen hali. Kremamsı dokusunda fıstığın aroması nazikçe hissediliyor.",
+   "gramaj": 185,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/fistikli-san-sebastian/kapak.webp",
+    "dongu_webm": "360/fistikli-san-sebastian/dongu.webm",
+    "dongu_mp4": "360/fistikli-san-sebastian/dongu.mp4"
+   }
+  },
+  {
+   "id": "firin-cheesecake-frambuazli",
+   "ad": "Fırın Cheesecake Frambuazlı",
+   "kategori": "Cheesecake'ler",
+   "aciklama": "Çıtır bisküvi tabanı üzerinde fırında pişmiş yoğun cheesecake, parlak frambuaz sosuyla taçlanıyor. Tatlı ve ekşi dengesi tam yerinde.",
+   "gramaj": 160,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/firin-cheesecake-frambuazli/kapak.webp",
+    "dongu_webm": "360/firin-cheesecake-frambuazli/dongu.webm",
+    "dongu_mp4": "360/firin-cheesecake-frambuazli/dongu.mp4"
+   }
+  },
+  {
+   "id": "soguk-cheesecake-limonlu",
+   "ad": "Soğuk Cheesecake Limonlu",
+   "kategori": "Cheesecake'ler",
+   "aciklama": "Bisküvi taban üzerinde hafif, serinletici bir krema ve ferah limon katmanı. Limonluk'un imza ferahlığını taşıyan bir lezzet.",
+   "gramaj": 200,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/soguk-cheesecake-limonlu/kapak.webp",
+    "dongu_webm": "360/soguk-cheesecake-limonlu/dongu.webm",
+    "dongu_mp4": "360/soguk-cheesecake-limonlu/dongu.mp4"
+   }
+  },
+  {
+   "id": "soguk-cheesecake-frambuazli",
+   "ad": "Soğuk Cheesecake Frambuazlı",
+   "kategori": "Cheesecake'ler",
+   "aciklama": "Pişirilmeden hazırlanan yumuşacık cheesecake, canlı frambuaz jölesiyle tamamlanıyor. Hafif, meyveli ve taze.",
+   "gramaj": 200,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/soguk-cheesecake-frambuazli/kapak.webp",
+    "dongu_webm": "360/soguk-cheesecake-frambuazli/dongu.webm",
+    "dongu_mp4": "360/soguk-cheesecake-frambuazli/dongu.mp4"
+   }
+  },
+  {
+   "id": "kalpli-mono-pasta",
+   "ad": "Kalpli Mono Pasta",
+   "kategori": "Pastalar",
+   "aciklama": "Kırmızı kadife kırıntılarla kaplı, papatya süslemeli kalp formunda tek kişilik pasta. Paylaşmak istemeyeceğiniz kadar zarif.",
+   "gramaj": 250,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/kalpli-mono-pasta/kapak.webp",
+    "dongu_webm": "360/kalpli-mono-pasta/dongu.webm",
+    "dongu_mp4": "360/kalpli-mono-pasta/dongu.mp4"
+   }
+  },
+  {
+   "id": "makaronlu-mono-pasta",
+   "ad": "Makaronlu Mono Pasta",
+   "kategori": "Pastalar",
+   "aciklama": "Kek taban üzerinde hafif kremalı mus, kırmızı meyve sosu ve tepesinde çikolata kaplı makaron. Tek kişilik, şık bir ikram.",
+   "gramaj": 250,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/makaronlu-mono-pasta/kapak.webp",
+    "dongu_webm": "360/makaronlu-mono-pasta/dongu.webm",
+    "dongu_mp4": "360/makaronlu-mono-pasta/dongu.mp4"
+   }
+  },
+  {
+   "id": "snickers",
+   "ad": "Snickers",
+   "kategori": "Pastalar",
+   "aciklama": "Çikolatalı kek, karamel ve yer fıstığının sütlü çikolata kaplamayla buluştuğu doyurucu dilim. Sevilen tadın pastane yorumu.",
+   "gramaj": 130,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/snickers/kapak.webp",
+    "dongu_webm": "360/snickers/dongu.webm",
+    "dongu_mp4": "360/snickers/dongu.mp4"
+   }
+  },
+  {
+   "id": "fistik-ruyasi",
+   "ad": "Fıstık Rüyası",
+   "kategori": "Pastalar",
+   "aciklama": "Kakaolu pandispanya katları arasında Antep fıstıklı krema, üzerinde bol fıstık tozu. Fıstık sevenler için hazırlandı.",
+   "gramaj": 170,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/fistik-ruyasi/kapak.webp",
+    "dongu_webm": "360/fistik-ruyasi/dongu.webm",
+    "dongu_mp4": "360/fistik-ruyasi/dongu.mp4"
+   }
+  },
+  {
+   "id": "devis-pasta",
+   "ad": "Devis Pasta",
+   "kategori": "Pastalar",
+   "aciklama": "Katman katman çikolatalı kek ve yoğun çikolata kreması, parlak ganaj kaplamayla. Gerçek çikolata tutkunlarına.",
+   "gramaj": 150,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/devis-pasta/kapak.webp",
+    "dongu_webm": "360/devis-pasta/dongu.webm",
+    "dongu_mp4": "360/devis-pasta/dongu.mp4"
+   }
+  },
+  {
+   "id": "mono-latte",
+   "ad": "Mono Latte",
+   "kategori": "Pastalar",
+   "aciklama": "Kahve aromalı hafif krema, mermer desenli çikolata süsleme ve çıtır fındık kaplı kenarlar. Kahvenizin en iyi eşlikçisi.",
+   "gramaj": 200,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/mono-latte/kapak.webp",
+    "dongu_webm": "360/mono-latte/dongu.webm",
+    "dongu_mp4": "360/mono-latte/dongu.mp4"
+   }
+  },
+  {
+   "id": "tiramisu",
+   "ad": "Tiramisu",
+   "kategori": "Pastalar",
+   "aciklama": "Kahveye doyurulmuş kek katları ve mascarpone kreması, üzerinde ince kakao. İtalyan klasiği, ölçülü bir tatlılıkla.",
+   "gramaj": 130,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/tiramisu/kapak.webp",
+    "dongu_webm": "360/tiramisu/dongu.webm",
+    "dongu_mp4": "360/tiramisu/dongu.mp4"
+   }
+  },
+  {
+   "id": "mozaik-pasta",
+   "ad": "Mozaik Pasta",
+   "kategori": "Pastalar",
+   "aciklama": "Bisküvi ve yoğun kakaolu kremanın soğukta dinlenerek kavuştuğu nostaljik lezzet, çikolata ve fındık süslemeli.",
+   "gramaj": 110,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/mozaik-pasta/kapak.webp",
+    "dongu_webm": "360/mozaik-pasta/dongu.webm",
+    "dongu_mp4": "360/mozaik-pasta/dongu.mp4"
+   }
+  },
+  {
+   "id": "bella-vista",
+   "ad": "Bella Vista",
+   "kategori": "Pastalar",
+   "aciklama": "Çikolatalı kek ve kremanın üzerinde parlak vişneler, çevresinde çikolata talaşı. Kara orman esintili zarif bir dilim.",
+   "gramaj": 200,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/bella-vista/kapak.webp",
+    "dongu_webm": "360/bella-vista/dongu.webm",
+    "dongu_mp4": "360/bella-vista/dongu.mp4"
+   }
+  },
+  {
+   "id": "profiterol-pasta",
+   "ad": "Profiterol Pasta",
+   "kategori": "Pastalar",
+   "aciklama": "Yumuşak çikolatalı kek üzerinde kremalı profiteroller ve akışkan çikolata sos. Sevilen tatlının pasta hali.",
+   "gramaj": 220,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/profiterol-pasta/kapak.webp",
+    "dongu_webm": "360/profiterol-pasta/dongu.webm",
+    "dongu_mp4": "360/profiterol-pasta/dongu.mp4"
+   }
+  },
+  {
+   "id": "baklavali-fistikli-sufle",
+   "ad": "Baklavalı Fıstıklı Sufle",
+   "kategori": "Sufleler",
+   "aciklama": "Çıtır yufka dokusunun içinden akan sıcak Antep fıstığı sosu. Baklava ile sufleyi buluşturan, sıcak servis edilen özel tatlı.",
+   "gramaj": 130,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/baklavali-fistikli-sufle/kapak.webp",
+    "dongu_webm": "360/baklavali-fistikli-sufle/dongu.webm",
+    "dongu_mp4": "360/baklavali-fistikli-sufle/dongu.mp4"
+   }
+  },
+  {
+   "id": "cikolatali-sufle",
+   "ad": "Çikolatalı Sufle",
+   "kategori": "Sufleler",
+   "aciklama": "Dışı hafif kabuklu, kaşığı daldırınca içinden akan sıcak bitter çikolata. Sıcak servis edilir.",
+   "gramaj": 130,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/cikolatali-sufle/kapak.webp",
+    "dongu_webm": "360/cikolatali-sufle/dongu.webm",
+    "dongu_mp4": "360/cikolatali-sufle/dongu.mp4"
+   }
+  },
+  {
+   "id": "makaron-cesitleri",
+   "ad": "Makaron Çeşitleri",
+   "kategori": "Makaron & Donut & Berliner",
+   "aciklama": "Dışı ince ve çıtır, içi yumuşacık renkli Fransız makaronları. Çeşitler: acıbademli, yabani meyveli, portakallı, yaban mersinli, fıstıklı ve çilekli.",
+   "gramaj": 185,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/makaron-cesitleri/kapak.webp",
+    "dongu_webm": "360/makaron-cesitleri/dongu.webm",
+    "dongu_mp4": "360/makaron-cesitleri/dongu.mp4"
+   }
+  },
+  {
+   "id": "donuts",
+   "ad": "Donuts",
+   "kategori": "Makaron & Donut & Berliner",
+   "aciklama": "Pofuduk hamuru ve renkli kaplamalarıyla günün en neşeli eşlikçisi. Çeşitler: frambuazlı, karamelli, çikolatalı, muzlu ve çilekli.",
+   "gramaj": 100,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/donuts/kapak.webp",
+    "dongu_webm": "360/donuts/dongu.webm",
+    "dongu_mp4": "360/donuts/dongu.mp4"
+   }
+  },
+  {
+   "id": "berliner-cesitleri",
+   "ad": "Berliner Çeşitleri",
+   "kategori": "Makaron & Donut & Berliner",
+   "aciklama": "Yumuşacık mayalı hamurun içi bol dolgulu. Çeşitler: çikolatalı, lotuslu, çilekli, vanilyalı, fıstıklı, kayısılı, frambuazlı ve karamelli.",
+   "gramaj": 130,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/berliner-cesitleri/kapak.webp",
+    "dongu_webm": "360/berliner-cesitleri/dongu.webm",
+    "dongu_mp4": "360/berliner-cesitleri/dongu.mp4"
+   }
+  },
+  {
+   "id": "limonata",
+   "ad": "Limonata",
+   "kategori": "İçecekler",
+   "aciklama": "%100 sıkma limondan hazırlanan, buz gibi servis edilen limonata. Limonluk'un imza ferahlığı.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/limonata/kapak.webp",
+    "dongu_webm": "360/limonata/dongu.webm",
+    "dongu_mp4": "360/limonata/dongu.mp4"
+   }
+  },
+  {
+   "id": "portakal-suyu",
+   "ad": "Portakal Suyu",
+   "kategori": "İçecekler",
+   "aciklama": "%100 sıkma portakal suyu; katkısız, doğal ve vitamin dolu. Soğuk servis edilir.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/portakal-suyu/kapak.webp",
+    "dongu_webm": "360/portakal-suyu/dongu.webm",
+    "dongu_mp4": "360/portakal-suyu/dongu.mp4"
+   }
+  },
+  {
+   "id": "nar-suyu",
+   "ad": "Nar Suyu",
+   "kategori": "İçecekler",
+   "aciklama": "%100 sıkma nar suyu; koyu yakut rengi, hafif mayhoş ve doğal. Soğuk servis edilir.",
+   "gramaj": null,
+   "fiyat": null,
+   "alerjenler": null,
+   "dosyalar": {
+    "kapak": "360/nar-suyu/kapak.webp",
+    "dongu_webm": "360/nar-suyu/dongu.webm",
+    "dongu_mp4": "360/nar-suyu/dongu.mp4"
+   }
+  }
+ ],
+ "kategori_idleri": {
+  "Cheesecake'ler": "cheesecake",
+  "Pastalar": "pastalar",
+  "Sufleler": "sufleler",
+  "Makaron & Donut & Berliner": "makaron",
+  "Türk Kahveleri": "turk-kahveleri",
+  "Sıcak Kahveler": "sicak-kahveler",
+  "Özel Kahveler": "ozel-kahveler",
+  "İçecekler": "icecekler"
+ }
 }
